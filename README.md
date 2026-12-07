@@ -4,7 +4,7 @@ Quake Enhanced
 
 Hello, Switch community! I hope you're all doing well! Today, for everyone who couldn't get their hands on Quake Remastered, I present to you this port: Quake Enhanced!
 
-This has been a community effort, not just my own work. Huge thanks to the original developers of Quake and fgsfdsfgs for creating the original homebrew port! This is my very first project for a community I'm so fond of. I hope you all enjoy playing it!
+This has been a community effort, not just my own work. Huge thanks to the original developers of Quake and fgsfdsfgs for creating the original homebrew port! This is my very first project for a community I'm so fond of. I hope you all enjoy playing it!this has also been tested on real hardware on my nintendo switch
 
 About the Project
 
